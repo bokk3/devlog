@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DevLog: Developer's Daily Journal
 
-## Getting Started
+A specialized journal for developers to log what they learned, bugs they fixed, and ideas they had each day.
 
-First, run the development server:
+## Features
+
+- **Daily Entries**: Quick entry form with fields for "Learned", "Built", "Struggled With"
+- **Code Snippets**: Syntax-highlighted code blocks in entries
+- **Search**: Full-text search across all entries
+- **Stats**: Track how many days you've coded, most productive days, etc.
+- **GitHub Integration**: Optionally pull in your commits for the day
+
+## Tech Stack
+
+- **Frontend**: Next.js, TailwindCSS
+- **Editor**: Monaco Editor or CodeMirror for code snippets
+- **Database**: SQLite
+- **API**: GitHub API for commit data
+
+## Setup
+
+```bash
+npm install
+npm install @monaco-editor/react better-sqlite3
+npm run dev
+```
+
+## Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
